@@ -1,3 +1,2 @@
 Welcome to the searchable-PDF wiki!
-
-OCRvision is a [Searchable PDF software](https://www.ocrvision.com) to convert scanned documents to searchable PDF
+This WIKI is about how to convert scanned PDF to searchable PDF. OCRvision is a [Searchable PDF software](https://www.ocrvision.com) to convert scanned documents to searchable PDF
